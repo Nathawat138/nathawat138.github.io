@@ -1,8 +1,7 @@
 ## 🎉 Happy New Year 2027!
-> ขอให้ปีนี้มีแต่ **green commits** ไม่มี conflict และ deploy ผ่านตั้งแต่ครั้งแรก 🚀
+>ขอให้ปีใหม่นี้ปลอดภัยจากเรื่องแย่ๆ มีแต่เรื่องดีๆ ที่ไม่ต้องมานั่งถอดรหัสให้ปวดหัว
 
-- 🐛 2026 bugs: `fixed` (หรือปล่อยเป็น feature)
-- ✨ 2027 goals: `work less, ship more, sleep well`
-- Status: `Ready to merge into a better year!`
+- **Payload:** สุขภาพแข็งแรง เงินเข้าไม่ขาดมือ
+- **Firewall:** บล็อกทุกความเครียดและคนเป็นพิษ
 
 ![steg](img/download.png)
