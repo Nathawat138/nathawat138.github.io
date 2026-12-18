@@ -5,9 +5,9 @@
 
 ## 📂 สารบัญ (Contents)
 
-- 👤 **[Profile](./Proflie.md)** — ข้อมูลส่วนตัวและช่องทางการติดต่อ
-- 🔐 **[Null-cipher](./Null-cipher/index.md)** — ผลงาน Null Cipher *(หรือ [เปิดดูโฟลเดอร์](./Null-cipher/))*
-- 🕵️ **[Steg]([./Steg.md](https://nathawat138.github.io/Steg))** — ผลงาน Steganography
+- 👤 **[Profile](https://nathawat138.github.io/Proflie)** — ข้อมูลส่วนตัวและช่องทางการติดต่อ
+- 🔐 **[Null-cipher](https://nathawat138.github.io/Null-cipher/)** — ผลงาน Null Cipher
+- 🕵️ **[Steg](https://nathawat138.github.io/Steg)** — ผลงาน Steganography
 
 ---
 © 2026–2027 Nathawat Thalanggan (Soll)
