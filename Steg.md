@@ -4,4 +4,4 @@
 - **Payload:** สุขภาพแข็งแรง เงินเข้าไม่ขาดมือ
 - **Firewall:** บล็อกทุกความเครียดและคนเป็นพิษ
 
-![steg](img/download.png)
+![steg](img/NathawatThalanggan.png)
