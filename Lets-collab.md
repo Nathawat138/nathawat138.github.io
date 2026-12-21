@@ -43,24 +43,24 @@
 ## รูปผลการทดลอง
 
 ### การสร้าง User บนเครื่อง Server
-![](img/ssh-collab-useradd.png)
+![](ssh-collab-useradd.png)
 
 ### เช็ค IP เครื่องและรัน `who` บน Server
-![](img/ssh-collab-who.png)
+![](ssh-collab-who.png)
 
 ### หน้าจอฝั่งผู้ใช้งานแต่ละคน
 
 **1. piyongkul - PuTTY (Windows)**
-![](img/ssh-collab-piyongkul.png)
+![](ssh-collab-piyongkul.png)
 
 **2. matnalin - a-Shell (iPadOS)**
-![](img/ssh-collab-matnalin.jpg)
+![](ssh-collab-matnalin.jpg)
 
 **3. jakkapat - Termius (iOS)**
-![](img/ssh-collab-jakkapat.jpg)
+![](ssh-collab-jakkapat.jpg)
 
 **4. nathawat - WebSSH (iPadOS)**
-![](img/ssh-collab-nathawat.jpg)
+![](ssh-collab-nathawat.jpg)
 
 ## สมาชิกกลุ่ม ซอลคลองหลวง
 
