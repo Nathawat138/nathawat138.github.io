@@ -36,4 +36,4 @@
 
 ## ภาพหลักฐานการทดลอง (Screenshot)
 
-![Integrity Checking in Linux](img/image.png)
+![Integrity Checking in Linux](img/linuxlogin.png)
