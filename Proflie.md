@@ -9,6 +9,8 @@
 ### 👤 About Me
 - **Name:** Nathawat Thalanggan
 - **Short Name:** Soll
+- **University:** Kasetsart University, Sriracha Campus (มก. ศรช.)
+- **Student ID:** 6730200138
 
-### 📬 Contact
+### 📫 Contact
 - **GitHub:** [@Nathawat138](https://github.com/Nathawat138)
