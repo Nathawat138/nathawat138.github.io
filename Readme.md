@@ -12,6 +12,7 @@
 - 🛡️ **[Antivirus](https://nathawat138.github.io/Antivirus)** — ผลงาน Antivirus
 - 🤝 **[Lets-collab](https://nathawat138.github.io/Lets-collab)** — ผลงาน Let's Collab
 - 🔍 **[Integrity_checking](https://nathawat138.github.io/Integrity_checking)** — ผลงาน Integrity Checking
+- 🔍 **[Misuse Case](https://nathawat138.github.io/Misuse_Case)** — ผลงาน Misuse Case
 
 ---
 
