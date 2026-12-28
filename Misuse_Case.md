@@ -86,4 +86,4 @@
 - [Jakkapat Srimek 6730200031 (`jakkapat`)](https://jakkapat1513123.github.io/Misuse-Case)
 - [Matnalin Chotwattanasakul 6730200685 (`matnalin`)](https://matnalinc-dotcom.github.io/Misuse-Case)
 - [Piyongkul Tongrujiroj 6730200618 (`piyongkul`)](https://kluaykai.github.io/Misuse-Case)
-- [Nathawat Thalanggan 6730200138 (`nathawat`)](https://nathawat138.github.io/Misuse-Case)
+- [Nathawat Thalanggan 6730200138 (`nathawat`)](https://nathawat138.github.io/Misuse_Case)
